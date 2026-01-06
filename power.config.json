@@ -1,0 +1,45 @@
+{
+  "appId": "a0d40785-ee0c-41c2-8b78-f81cd76b0d99",
+  "appDisplayName": "template",
+  "description": null,
+  "environmentId": "cfb2b0ed-60c1-e1e1-837c-40a7cbe18613",
+  "buildPath": "./dist",
+  "buildEntryPoint": "index.html",
+  "logoPath": "Default",
+  "localAppUrl": "http://localhost:3000/",
+  "region": "prod",
+  "connectionReferences": {
+    "db8de7ff-213f-4982-ad89-bb6a51ace6c3": {
+      "id": "/providers/Microsoft.PowerApps/apis/shared_office365users",
+      "displayName": "Office 365 Users",
+      "dataSources": [
+        "office365users"
+      ],
+      "dataSets": {}
+    },
+    "4678683e-c4ef-419a-b93e-ef8fe0eab572": {
+      "id": "/providers/Microsoft.PowerApps/apis/shared_commondataserviceforapps",
+      "displayName": "Microsoft Dataverse",
+      "dataSources": [
+        "commondataserviceforapps"
+      ],
+      "dataSets": {}
+    }
+  },
+  "databaseReferences": {
+    "default.cds": {
+      "state": "Configured",
+      "instanceUrl": "https://org30261900.crm.dynamics.com/",
+      "webApiVersion": "v9.0",
+      "dataSources": {
+        "feedingentries": {
+          "entitySetName": "mt_feedingentries",
+          "logicalName": "mt_feedingentry",
+          "isHidden": false
+        }
+      },
+      "version": "v9.0",
+      "environmentVariableName": ""
+    }
+  }
+}
